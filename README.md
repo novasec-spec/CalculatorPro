@@ -1,57 +1,67 @@
-# Welcome to Calculator pro finance app 👋
+# Calculator Pro
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A calculator and finance app for Android and iOS, built with **React Native** and **Expo**. It combines a clean everyday calculator with live currency exchange and crypto prices, plus a home-screen rates widget.
 
+![Expo](https://img.shields.io/badge/Expo-SDK%2054-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-blue)
 
-# Screenshots of the app
+## Screenshots
 
-![Calculator Screen](./assets/images/calculator.jpg)
-![Currency Exchange Screen](./assets/images/currency.jpg)
-![Crypto Currencies Screen](./assets/images/crypto.jpg)
+| Calculator | Currency exchange | Crypto prices |
+| --- | --- | --- |
+| ![Calculator screen](./assets/images/calculator.jpg) | ![Currency exchange screen](./assets/images/currency.jpg) | ![Crypto screen](./assets/images/crypto.jpg) |
 
-## Get started
+## Features
 
-1. Clone the repo
+- **Calculator** with calculation history
+- **Currency converter** using live USD-based exchange rates ([ExchangeRate-API](https://www.exchangerate-api.com/))
+- **Crypto prices** for Bitcoin and Ethereum ([CoinGecko API](https://www.coingecko.com/en/api))
+- **Home-screen widget** showing the latest rates (Android)
+- **Haptic feedback** and optional key sounds
 
-   ```bash
-     gitclone:https://github.com/novasec-spec/CalculatorPro.git
-     cd ~/CalculatorPro
-     ```
-2. Install dependencies
+## Tech stack
 
-   ```bash
-   npm install
-   ```
+React Native, Expo SDK 54, Expo Router, expo-haptics, expo-audio, axios, react-native-android-widget, EAS Build.
 
-3. Start the app
+## Getting started
 
-   ```bash
-   npx expo start
-   ```
-4. Install Expo Go from playstore
+### Prerequisites
 
-5. Open Expo Go and paste the url link and view the app 
+- Node.js 18 or newer
+- The [Expo Go](https://expo.dev/go) app on your phone, or an Android emulator / iOS simulator
 
-Enjoy 
+### Run locally
 
-In the output, you'll find options to open the app in a
+```bash
+git clone https://github.com/novasec-spec/CalculatorPro.git
+cd CalculatorPro
+npm install
+npx expo start
+```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Scan the QR code with Expo Go (Android) or the Camera app (iOS). You can also press `a` to open an Android emulator or `i` for the iOS simulator.
 
+> The home-screen widget needs a [development build](https://docs.expo.dev/develop/development-builds/introduction/); it does not run inside Expo Go.
 
-## Learn more
+### Build an APK
 
-To learn more about developing your project with Novasec Technologies, look at the following resources:
+```bash
+npm install -g eas-cli
+eas build -p android --profile preview
+```
 
-- [Novasec documentation](https://docs.novasec.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.novasec.dev/guides).
-- [Learn Novasec tutorial](https://docs.novasec.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Project structure
 
-## Join the community
+```
+app/          # Screens (Expo Router)
+components/   # Reusable UI components
+widget/       # Android home-screen rates widget
+hooks/        # Theme and colour-scheme hooks
+utils/        # Sound helpers
+assets/       # Icons, splash and screenshots
+```
 
-Join our community of developers creating universal apps.
+## Contact
 
-- [Contact Developer](mailto:technologiesnovasec@gmail.com): View our open source platform and contribute.
-- [Discord community](https://chat.novasec.dev): Chat with Novasec users and ask questions.
+Built by [John Munga (novasec-spec)](https://github.com/novasec-spec) · [technologiesnovasec@gmail.com](mailto:technologiesnovasec@gmail.com)
